@@ -24,7 +24,7 @@ public class XmlHandler : IWriter<IWriterSetup, ITarget, IRun, string>
         throw new global::System.NotImplementedException();
     }
 
-    public Task<string> ApplyContentToTargetAsync(ITarget target, IRun run, IWriterSetup writerSetup, string content)
+    public Task<string> ApplyContentToTargetAsync(ITarget target, IRun run, IWriterSetup writerSetup, string output)
     {
         throw new global::System.NotImplementedException();
     }

@@ -89,11 +89,11 @@ public class ProjectTextFileWriter : IWriter<IMsBuildWriterSetup, IProject, ICod
     /// <param name="target">The target information.</param>
     /// <param name="run">The target output information.</param>
     /// <param name="writerSetup">The writer setup.</param>
-    /// <param name="textOutput">The output.</param>
+    /// <param name="output">The output.</param>
     /// <returns>
     /// A <see cref="Task" />.
     /// </returns>
-    public async Task<string> ApplyContentToTargetAsync(IProject target, ICodeRun run, IMsBuildWriterSetup writerSetup, ITextOutput textOutput)
+    public async Task<string> ApplyContentToTargetAsync(IProject target, ICodeRun run, IMsBuildWriterSetup writerSetup, ITextOutput output)
     {
         var filePath = Path.Combine(
             target.FolderPath,
@@ -102,18 +102,18 @@ public class ProjectTextFileWriter : IWriter<IMsBuildWriterSetup, IProject, ICod
 
         if (this.project == null)
         {
-            await IO.File.WriteAllTextAsync(filePath, textOutput.Text).ConfigureAwait(false);
+            await IO.File.WriteAllTextAsync(filePath, output.Text).ConfigureAwait(false);
         }
         else
         {
             var document = this.project.Documents.FirstOrDefault(x => filePath.Equals(x.FilePath));
             if (document != null)
             {
-                await IO.File.WriteAllTextAsync(filePath, textOutput.Text).ConfigureAwait(false);
+                await IO.File.WriteAllTextAsync(filePath, output.Text).ConfigureAwait(false);
             }
             else
             {
-                document = this.project.AddDocument(run.Name, textOutput.Text, NameHelper.GetFolderPath(run.Namespace), filePath);
+                document = this.project.AddDocument(run.Name, output.Text, NameHelper.GetFolderPath(run.Namespace), filePath);
                 this.project = document.Project;
             }
         }

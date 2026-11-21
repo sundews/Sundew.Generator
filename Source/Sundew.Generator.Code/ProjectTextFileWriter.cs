@@ -62,18 +62,18 @@ public class ProjectTextFileWriter : IWriter<IFileWriterSetup, IProject, ICodeRu
     /// <param name="target">The target.</param>
     /// <param name="run">The run.</param>
     /// <param name="writerSetup">The writer setup.</param>
-    /// <param name="textOutput">The text output.</param>
+    /// <param name="output">The output.</param>
     /// <returns>
     /// The file path.
     /// </returns>
-    public async Task<string> ApplyContentToTargetAsync(IProject target, ICodeRun run, IFileWriterSetup writerSetup, ITextOutput textOutput)
+    public async Task<string> ApplyContentToTargetAsync(IProject target, ICodeRun run, IFileWriterSetup writerSetup, ITextOutput output)
     {
         var filePath = Path.Combine(
             target.FolderPath,
             Path.Combine(NameHelper.GetFolderPath(run.Namespace).ToArray()),
             run.FileName.ToStringOrEmpty());
 
-        await IO.File.WriteAllTextAsync(filePath, textOutput.Text).ConfigureAwait(false);
+        await IO.File.WriteAllTextAsync(filePath, output.Text).ConfigureAwait(false);
 
         return filePath;
     }
