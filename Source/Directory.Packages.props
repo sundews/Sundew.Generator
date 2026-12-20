@@ -17,12 +17,12 @@
     <PackageVersion Include="Newtonsoft.Json" Version="13.0.4" />
     <PackageVersion Include="PolySharp" Version="1.17.1" />
     <PackageVersion Include="StyleCop.Analyzers" Version="1.3.180" />
-    <PackageVersion Include="Sundew.Base.Collections" Version="18.0.1-u20261220-101946-ci" />
-    <PackageVersion Include="Sundew.Base.Computation" Version="18.0.1-u20261220-101946-ci" />
-    <PackageVersion Include="Sundew.Base.Text" Version="18.0.1-u20261220-101946-ci" />
-    <PackageVersion Include="Sundew.Base.Threading" Version="18.0.1-u20261220-101946-ci" />
+    <PackageVersion Include="Sundew.Base.Collections" Version="19.0.0" />
+    <PackageVersion Include="Sundew.Base.Computation" Version="19.0.0" />
+    <PackageVersion Include="Sundew.Base.Text" Version="19.0.0" />
+    <PackageVersion Include="Sundew.Base.Threading" Version="19.0.0" />
     <PackageVersion Include="Sundew.IO" Version="1.0.0" />
-    <PackageVersion Include="Sundew.Packaging.Publish" Version="10.0.18-u20261220-090545-ci" />
+    <PackageVersion Include="Sundew.Packaging.Publish" Version="10.0.18" />
     <PackageVersion Include="System.Threading.Tasks.Parallel" Version="4.3.0" />
     <PackageVersion Include="TransparentMoq" Version="4.20.70.2" />
     <PackageVersion Include="TUnit" Version="1.87.12" />
