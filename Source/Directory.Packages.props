@@ -22,7 +22,7 @@
     <PackageVersion Include="Sundew.Base.Text" Version="19.0.0" />
     <PackageVersion Include="Sundew.Base.Threading" Version="19.0.0" />
     <PackageVersion Include="Sundew.IO" Version="1.0.0" />
-    <PackageVersion Include="Sundew.Packaging.Publish" Version="10.0.18" />
+    <PackageVersion Include="Sundew.Packaging.Publish" Version="10.0.20" />
     <PackageVersion Include="System.Threading.Tasks.Parallel" Version="4.3.0" />
     <PackageVersion Include="TransparentMoq" Version="4.20.70.2" />
     <PackageVersion Include="TUnit" Version="1.87.12" />

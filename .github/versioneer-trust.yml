@@ -1,0 +1,13 @@
+# Which builds may release Sundew.Generator. An admin applies this file to the Versioneer server; the build doesn't read it:
+#   vnr trust apply -f .github/versioneer-trust.yml --server <url> --key-id admin --private-key admin.pem
+account: sundews
+package: nuget/Sundew.Generator
+policies:
+  - name: github-generator # unique in the account
+    issuer: github
+    match:
+      repository: sundews/Sundew.Generator
+      workflow: .github/workflows/dotnet.yml
+      # main: a commit message with "=> release" releases from main
+      ref: ["refs/heads/main", "refs/heads/release/*", "refs/tags/release"]
+    allow: [stable]
